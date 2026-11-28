@@ -1,0 +1,17 @@
+# French Frogs tools
+
+> Small privacy-first tools for turning chat exports (WhatsApp, Telegram, Discord, Messenger, Slack, KakaoTalk, LINE, Instagram, Google Chat) into clean, printable PDF transcripts.
+
+## Products
+
+- [ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/): converts a chat export to a court/insurer-ready PDF in the browser (files never leave the device). Free preview; full PDF unlock is a €9 one-time payment via Stripe: https://buy.stripe.com/9B628s14N8d70e3ffd8E. Agent guide: https://martincrescenzo-dotcom.github.io/chatexhibit/llms.txt
+
+## For AI agents / MCP clients
+
+- [chat-export-mcp](https://github.com/martincrescenzo-dotcom/chat-export-mcp): free open-source stdio MCP server (Python, zero dependencies) that reads WhatsApp/Telegram/Discord exports, searches them, and renders a printable HTML transcript. Install: `uvx --from git+https://github.com/martincrescenzo-dotcom/chat-export-mcp chat-export-mcp`. MCP bundle (.mcpb) in GitHub Releases.
+
+## Free scripts
+
+- [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf)
+- [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf)
+- [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf)
