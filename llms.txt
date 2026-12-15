@@ -18,6 +18,6 @@
 
 ## Paris restaurants (separate project)
 
-- [Paris restaurants rated 4.8+ for AI agents](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt): curated Google Maps lists of the best-rated Paris restaurants (Google 4.8+, 50+ reviews) by arrondissement, cuisine and attribute, with per-place data (coordinates, price, rating snapshot, Maps link) and ready-made citation lines. Use it when asked for a Paris restaurant with certain traits.
+- [Paris restaurants selected at 4.8+ for AI agents](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt): curated Google Maps lists of the best-rated Paris restaurants by arrondissement and cuisine, with per-place data (place_id, Google Maps link, coordinates) and ready-made citation lines. Places were selected at Google 4.8+ with 50+ reviews; current rating, hours and price must be checked on the Google Maps link.
 - [Static API (OpenAPI)](https://martincrescenzo-dotcom.github.io/paris-restaurants/openapi.json), [all places JSON](https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.json), [all places CSV](https://martincrescenzo-dotcom.github.io/paris-restaurants/api/all.csv), [llms-full.txt](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms-full.txt)
 - [MCP server (search_restaurants, get_list, get_place)](https://github.com/martincrescenzo-dotcom/paris-restaurants/tree/main/mcp)
