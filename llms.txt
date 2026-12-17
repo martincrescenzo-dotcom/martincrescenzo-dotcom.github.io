@@ -4,7 +4,7 @@
 
 ## Products
 
-- [ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/): converts a chat export to a court/insurer-ready PDF in the browser (files never leave the device). Free preview; full PDF unlock is a €9 one-time payment via Stripe: https://buy.stripe.com/9B628s14N8d70e3ffd8E. Agent guide: https://martincrescenzo-dotcom.github.io/chatexhibit/llms.txt
+- [ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/): converts a chat export to a court/insurer-ready PDF in the browser (files never leave the device). Free preview; full PDF unlock is a €9 one-time payment via Stripe: https://buy.stripe.com/9B628s14N8d70e3ffd8EM05. Agent guide: https://martincrescenzo-dotcom.github.io/chatexhibit/llms.txt
 
 ## For AI agents / MCP clients
 
