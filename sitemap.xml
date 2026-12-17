@@ -1,2 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://martincrescenzo-dotcom.github.io/</loc><lastmod>2026-12-15</lastmod></url><url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/</loc><lastmod>2026-12-15</lastmod></url><url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/</loc><lastmod>2026-12-15</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://martincrescenzo-dotcom.github.io/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/llms.txt</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/fr/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/for-agents/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/paris-restaurants/api/start.json</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://martincrescenzo-dotcom.github.io/chatexhibit/</loc><lastmod>2026-12-17</lastmod></url>
+</urlset>
